@@ -20,10 +20,10 @@
   <br><br>
 </div>
 
-My contributions to the [#TidyTuesday challenge](https://github.com/rfordatascience/tidytuesday), a weekly social data project that focusses on understanding how to summarize and arrange data to make meaningful and/or beautiful charts with `{ggplot2}`, `{tidyr}`, `{dplyr}` and other tools that are part of the [`{tidyverse}`](https://www.tidyverse.org/) ecosystem. The project was founded in 2018 by [Thomas Mock](https://thomasmock.netlify.com/) and organized by the [R4DS ("`R` for Data Science") online learning community](https://twitter.com/r4dscommunity). The intent is to provide a safe and supportive forum to practice their wrangling and data visualization skills.  
+My contributions to the [#TidyTuesday challenge](https://github.com/rfordatascience/tidytuesday), a weekly social data project that focuses on understanding how to summarize and arrange data to make meaningful and/or beautiful charts with `{ggplot2}`, `{tidyr}`, `{dplyr}` and other tools that are part of the [`{tidyverse}`](https://www.tidyverse.org/) ecosystem. The project was founded in 2018 by [Thomas Mock](https://thomasmock.netlify.com/) and organized by the [R4DS ("`R` for Data Science") online learning community](https://twitter.com/r4dscommunity). The intent is to provide a safe and supportive forum to practice their wrangling and data visualization skills.
 
-> **DISCLAIMER:**  
-❌ no Illustrator or Photoshop was harmed during the making of these visualizations.  
+> **DISCLAIMER:**
+❌ no Illustrator or Photoshop was harmed during the making of these visualizations.
 💯 certified ggplot quality.
 
 <details>
@@ -399,7 +399,7 @@ My contributions to the [#TidyTuesday challenge](https://github.com/rfordatascie
 ***
 
 ### [Week 2019/50](https://github.com/Z3tt/TidyTuesday/tree/main/plots/2019_50) 🎤 [Replicating Plots](https://simplystatistics.org/2019/08/28/you-can-replicate-almost-any-plot-with-ggplot2/) by [Matt Daniels](https://pudding.cool/projects/vocabulary/) in R
-![./plots/2019_50/2019_50_Replicate_Rap_bee_original.png](https://raw.githubusercontent.com/Z3tt/TidyTuesday/main/plots/2019_50/2019_50_Replicate_Rap_bee_original.png)  
+![./plots/2019_50/2019_50_Replicate_Rap_bee_original.png](https://raw.githubusercontent.com/Z3tt/TidyTuesday/main/plots/2019_50/2019_50_Replicate_Rap_bee_original.png)
 ![./plots/2019_50/2019_50_Replicate_Rap_text_original.png](https://raw.githubusercontent.com/Z3tt/TidyTuesday/main/plots/2019_50/2019_50_Replicate_Rap_text_original.png)
 
 ***
